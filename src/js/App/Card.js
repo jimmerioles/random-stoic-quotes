@@ -176,7 +176,7 @@ class Card {
     * @param {string} image - Image filename with extension.
     */
     setBackgroundImage(image) {
-        this.el.style.backgroundImage = `linear-gradient(rgba(43, 49, 52, 0.85), rgba(43, 49, 52, 0.85)), url('https://jimmerioles.github.io/random-stoic-quotes/dist/images/${image}')`;
+        this.el.style.backgroundImage = `linear-gradient(rgba(43, 49, 52, 0.85), rgba(43, 49, 52, 0.85)), url('https://jimmerioles.com/random-stoic-quotes/dist/images/${image}')`;
     }
 }
 

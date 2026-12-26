@@ -71,7 +71,7 @@ class TweetButton {
     */
     setIntent(quote) {
         let text = encodeURIComponent(`"${quote.text}" —${quote.author}`);
-        let url = encodeURIComponent('https://jimmerioles.github.io/random-stoic-quotes');
+        let url = encodeURIComponent('https://jimmerioles.com/random-stoic-quotes');
         let hashtags = 'Stoicism,Stoic,Quotes,100DaysOfCode,freeCodeCamp';
         let related = encodeURIComponent('jimmerioles,Created Random Stoic Quotes and Random Stoic Quotes API.');
 
